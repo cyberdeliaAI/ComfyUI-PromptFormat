@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-promptformat"
+description = "Prompt cleanup for ComfyUI — port of sd-webui-prompt-format. Dedupe tags, fix bracket/comma spacing, swap underscores. Button-driven, not realtime."
+version = "1.0.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/cyberdeliaAI/ComfyUI-PromptFormat"
+
+[tool.comfy]
+PublisherId = "cyberdelia"
+DisplayName = "Prompt Format"
+Icon = ""
