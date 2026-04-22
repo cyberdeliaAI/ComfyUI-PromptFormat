@@ -32,10 +32,6 @@ Formatting is **not realtime** in either case. The button runs on click; the nod
 
 ## Installation
 
-### ComfyUI Manager
-
-Search for **Prompt Format** and install.
-
 ### Manual
 
 ```bash
