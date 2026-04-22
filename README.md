@@ -1,5 +1,19 @@
 # ComfyUI-PromptFormat
 
+Prompt cleanup for ComfyUI.
+
+## Before / After
+
+One click on `✨ Format` turns this:
+
+![Before formatting — messy prompt with underscores and duplicates](examples/example01.png)
+
+...into this:
+
+![After formatting — underscores replaced, duplicates removed, spacing fixed](examples/example02.png)
+
+Note how `the_legend_of_zelda:_breath_of_the_wild` becomes `the legend of zelda:breath of the wild`, duplicates like `gloves` are removed, and colon spacing is tightened — without touching your tag weights or brackets.
+
 ## What it does
 
 - **Dedupe tags** — removes duplicates, with optional regex-based aliases (e.g. `1girl: girl, woman, lady`).
@@ -11,6 +25,8 @@
 ## Two ways to use it
 
 ### 1. The nodes — automatic formatting on run
+
+![The two Cyberdelia nodes: Prompt Format and Prompt Format + Encode](examples/example03.png)
 
 - **Prompt Format (Cyberdelia)** — string → string. Drop it between any text source and your text encoder.
 - **Prompt Format + Encode (Cyberdelia)** — string + CLIP → CONDITIONING. Combines formatting and CLIP encoding in one step.
@@ -27,6 +43,8 @@ A `✨ Format` and `↶ Undo` button is injected into the stock text encoder nod
 - `BNK_CLIPTextEncodeAdvanced` and `smZ CLIPTextEncode`
 
 Right-click for per-node-type toggles (dedupe / remove underscores / append comma), stored in localStorage. Exclusions and aliases aren't exposed on foreign nodes — if you need those, chain a `Prompt Format` node instead.
+
+![Right-click context menu with Dedupe / Remove underscores / Append comma toggles](examples/example04.png)
 
 Formatting is **not realtime** in either case. The button runs on click; the node runs on workflow execute.
 

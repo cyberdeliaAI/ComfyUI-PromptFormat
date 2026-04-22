@@ -1,5 +1,4 @@
 """ComfyUI-PromptFormat — Cyberdelia
-Port of sd-webui-prompt-format to ComfyUI.
 """
 
 from .prompt_format import PromptFormatNode, PromptFormatEncodeNode
