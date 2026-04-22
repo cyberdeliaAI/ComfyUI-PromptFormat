@@ -1,13 +1,10 @@
 """
 ComfyUI-PromptFormat
-Port of sd-webui-prompt-format (Forge Neo) to ComfyUI.
 
 Cleans up prompts: removes duplicate tags, fixes bracket/comma spacing,
 swaps underscores to spaces (with exclusions), and optionally appends
 a trailing comma per line.
 
-Unlike the Forge extension, LoRA syntax <lora:...> is stripped,
-since ComfyUI handles LoRAs via dedicated loader nodes.
 """
 
 from __future__ import annotations

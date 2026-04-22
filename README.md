@@ -1,7 +1,5 @@
 # ComfyUI-PromptFormat
 
-Prompt cleanup for ComfyUI. A port of [sd-webui-prompt-format](https://github.com/Haoming02/sd-webui-prompt-format) with a ComfyUI-native UX: **click-to-format**, not realtime.
-
 ## What it does
 
 - **Dedupe tags** — removes duplicates, with optional regex-based aliases (e.g. `1girl: girl, woman, lady`).
@@ -68,7 +66,3 @@ score_9, score_8_up, score_7_up, masterpiece_v2
 ```
 
 Embedding filenames in your `embeddings/` folder are auto-detected and always protected.
-
-## Credits
-
-Ported from [sd-webui-prompt-format](https://github.com/Haoming02/sd-webui-prompt-format) by Haoming02 (MIT-licensed). All formatting logic is derived from the original `prompt_format.js`.
